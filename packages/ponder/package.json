@@ -1,0 +1,20 @@
+{
+  "name": "@worldcuppvp/ponder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx ponder dev",
+    "start": "npx ponder start",
+    "codegen": "npx ponder codegen"
+  },
+  "dependencies": {
+    "hono": "^4.4.0",
+    "ponder": "^0.16.6",
+    "viem": "^2.47.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}

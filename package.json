@@ -1,0 +1,16 @@
+{
+  "name": "worldcuppvp",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "yarn workspace @worldcuppvp/app dev",
+    "build": "yarn workspace @worldcuppvp/app build",
+    "start": "yarn workspace @worldcuppvp/app start",
+    "lint": "yarn workspace @worldcuppvp/app lint",
+    "dev:ponder": "yarn workspace @worldcuppvp/ponder dev",
+    "build:contracts": "yarn workspace @worldcuppvp/contracts build",
+    "test:contracts": "yarn workspace @worldcuppvp/contracts test"
+  }
+}

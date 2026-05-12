@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "strict": true,
+    "rootDir": ".",
+    "paths": {
+      "ponder:registry": ["./node_modules/ponder/registry"],
+      "ponder:api": ["./node_modules/ponder/api"],
+      "ponder:schema": ["./node_modules/ponder/schema"]
+    }
+  },
+  "include": ["src/**/*.ts", "ponder.config.ts", "ponder.schema.ts"]
+}

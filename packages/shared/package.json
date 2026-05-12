@@ -1,0 +1,15 @@
+{
+  "name": "@worldcuppvp/shared",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./contracts": "./contracts.js",
+    "./teamSymbols": "./teamSymbols.js",
+    "./graphql": "./graphql/queries.js"
+  },
+  "peerDependencies": {
+    "@apollo/client": "^4.0.0"
+  }
+}
